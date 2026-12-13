@@ -46,4 +46,4 @@ Pour publier une version :
 
 - **Manifeste** : quand `manifest-prod.xml` change dans le projet add-in, recopier la nouvelle version dans `download/EstimLink-manifest.xml`.
 - **Tarifs** : les montants du plan Pro sont des placeholders (`—`) à remplacer dans `index.html` (section `#tarifs`).
-- **Contact** : les liens `mailto:` pointent sur sanou.moham92@gmail.com.
+- **Contact** : les liens `mailto:` pointent sur ngniorconceptions@gmail.com.
