@@ -5,3 +5,10 @@
 @media(max-width:639px){.hero-large .product-hero{width:calc(100% - 40px)}}
 .tour-controls{gap:6px}.tour-controls button{padding-block:17px}@media(max-width:700px){.tour-controls button{padding-block:14px}#tab-accueil{grid-column:1/-1}}
 .archicad-mesures{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%;max-width:580px;justify-self:end;min-width:0}.archicad-mesures figure{margin:0;min-width:0}.archicad-mesures .screenshot-button{border-radius:14px;box-shadow:0 18px 44px #0003}.archicad-mesures figcaption{font-size:12px;color:#c7d7c6;text-align:center;padding-top:14px}@media(min-width:1200px){.archicad-grid{grid-template-columns:.85fr 1fr;gap:80px}}@media(max-width:700px){.archicad-mesures{justify-self:center;gap:12px}.archicad-mesures .screenshot-button{border-radius:9px}}
+/* Boîte du logiciel, à côté du téléchargement */
+.download-grid.single-download{grid-template-columns:minmax(0,980px)}
+.download-card.with-box{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px;align-items:center;padding:44px 52px}
+.download-box{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 24px #14351c38)}
+.download-body{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+@media(max-width:900px){.download-card.with-box{grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:32px;padding:30px}}
+@media(max-width:639px){.download-card.with-box{grid-template-columns:minmax(0,1fr);gap:28px;padding:28px 25px}.download-box{max-width:230px;margin-inline:auto}}
