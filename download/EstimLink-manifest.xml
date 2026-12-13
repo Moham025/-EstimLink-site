@@ -11,7 +11,7 @@
   <!-- IMPORTANT! Id must be unique for your add-in, if you reuse this manifest ensure that you change this id to a new GUID. -->
   <Id>b7c0607c-9b62-421b-be6d-2eb587dbef35</Id>
 
-  <Version>1.0.0.1</Version>
+  <Version>1.0.0.3</Version>
   <ProviderName>Estim Link</ProviderName>
   <DefaultLocale>fr-FR</DefaultLocale>
   <!-- The display name of your add-in. Used on the store and various places of the Office UI such as the add-ins dialog. -->
@@ -55,10 +55,10 @@
           <!-- Function file is a HTML page that includes the JavaScript where functions for ExecuteAction will be called. -->
           <FunctionFile resid="Commands.Url" />
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
-            <!-- Use OfficeTab to extend an existing Tab. Use CustomTab to create a new tab. -->
-            <CustomTab id="DeepSeekTab">
+            <!-- Bouton dans l'onglet Accueil d'Excel (TabHome). Excel n'accepte pas un onglet Accueil et un onglet dédié à la fois. -->
+            <OfficeTab id="TabHome">
               <!-- Ensure you provide a unique id for the group. Recommendation for any IDs is to namespace using your company name. -->
-              <Group id="DeepSeek.CommandsGroup">
+              <Group id="EstimLink.CommandsGroup">
                 <!-- Label for your group. resid must point to a ShortString resource. -->
                 <Label resid="CommandsGroup.Label" />
                 <!-- Icons. Required sizes 16,32,80, optional 20, 24, 40, 48, 64. Strongly recommended to provide all sizes for great UX. -->
@@ -85,15 +85,14 @@
                   </Icon>
                   <!-- This is what happens when the command is triggered (E.g. click on the Ribbon). Supported actions are ExecuteFunction or ShowTaskpane. -->
                   <Action xsi:type="ShowTaskpane">
-                    <TaskpaneId>ButtonId1</TaskpaneId>
+                    <TaskpaneId>Office.AutoShowTaskpaneWithDocument</TaskpaneId>
                     <!-- Provide a url resource id for the location that will be displayed on the task pane. -->
                     <SourceLocation resid="Taskpane.Url" />
                   </Action>
                 </Control>
 
               </Group>
-              <Label resid="DeepSeekTab.Label" />
-            </CustomTab>
+            </OfficeTab>
           </ExtensionPoint>
         </DesktopFormFactor>
       </Host>
@@ -112,11 +111,10 @@
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="Estim Link chargée !"/>
         <bt:String id="CommandsGroup.Label" DefaultValue="Estim Link"/>
-        <bt:String id="DeepSeekTab.Label" DefaultValue="Estim Link"/>
         <bt:String id="TaskpaneButton.Label" DefaultValue="Estim Link"/>
       </bt:ShortStrings>
       <bt:LongStrings>
-        <bt:String id="GetStarted.Description" DefaultValue="Votre add-in s'est chargé. Cliquez sur le bouton dans l'onglet Estim Link pour ouvrir le panneau."/>
+        <bt:String id="GetStarted.Description" DefaultValue="Votre add-in s'est chargé. Cliquez sur le bouton Estim Link dans l'onglet Accueil pour ouvrir le panneau."/>
         <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Cliquez pour ouvrir le panneau latéral Estim Link"/>
       </bt:LongStrings>
     </Resources>
