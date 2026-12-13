@@ -62,7 +62,6 @@
         <li>Archicad installé plus tard ? Relancez l'installeur EstimLink pour ajouter Tapir.</li>
     </ol>
 
-    <div class="doc-callout"><p>Le chargement manuel du manifeste dépend de votre version d’Excel et des autorisations de votre organisation. Si l’option est absente, rapprochez-vous de votre administrateur.</p></div>
     <h2 id="web">3. Installer dans Excel sur le web (alternative sans installeur)</h2>
     <ol>
         <li>Téléchargez le <a href="/download/EstimLink-manifest.xml" download="EstimLink-manifest.xml" style="color:var(--accent);">manifeste seul</a> (<code>EstimLink-manifest.xml</code>).</li>
@@ -71,19 +70,27 @@
         <li>Onglet <strong>Mes compléments</strong> → <strong>Charger mon complément</strong> (Upload My Add-in).</li>
         <li>Sélectionnez le fichier téléchargé, puis validez : le bouton <strong>Estim Link</strong> apparaît dans l'onglet <strong>Accueil</strong>.</li>
     </ol>
+    <div class="doc-callout"><p>Le chargement manuel du manifeste dépend de votre version d’Excel et des autorisations de votre organisation. Si l’option est absente, rapprochez-vous de votre administrateur.</p></div>
 
     <h2 id="connexion">4. Compte et enregistrement</h2>
     <p>Le travail local est accessible sans compte. L’agent installé avec EstimLink enregistre vos projets sur votre poste : vérifiez le statut « Enregistré » dans le panneau. Si l’agent est arrêté ou trop ancien, vos projets ne sont pas enregistrés : relancez l’installeur.</p>
     <h2 id="premier-devis">5. Premiers pas</h2>
     <ol><li>Dans Excel, utilisez les palettes <strong>Titre / Total / Recap / RecapG</strong> pour construire vos lots et récapitulatifs.</li><li>Organisez les feuilles de quantités et leurs formules reliées. Recherchez vos prix dans votre bibliothèque ou dans <strong>Mercurial</strong>, puis choisissez Min, Moy ou Max.</li><li>Vérifiez l’enregistrement dans l’agent local. En mode avancé (à activer dans Profil), utilisez le partage <strong>.estimlink</strong> pour transmettre les éléments souhaités à un collègue.</li></ol>
     <p>La v2 ne comporte pas de chat intégré au volet. Son serveur MCP se configure séparément avec un agent IA externe compatible.</p>
-    <h2 id="liaison">6. Connecter ArchiCAD</h2>
-    <p>
-        Le connecteur ArchiCAD (étape 2) doit être installé, et Archicad ouvert avec votre projet.
-        Depuis l'onglet <strong>ArchiCAD</strong> du panneau, chargez votre maquette : EstimLink résout
-        les références de la maquette
-        pour injecter les quantités du modèle dans vos postes.
-    </p>
+    <h2 id="liaison">6. Importer une quantité d'Archicad</h2>
+    <p>Ouvrez votre projet dans Archicad et Excel avec Estim Link. Dans l'onglet <strong>Accueil</strong> du panneau, la <strong>Palette quantité</strong> affiche un <strong>point vert</strong> à côté d'ArchiCAD quand la liaison fonctionne.</p>
+    <ol>
+        <li>Dans Archicad, sélectionnez les éléments à mesurer. Revenez sur le panneau : il affiche le nombre d'éléments sélectionnés.</li>
+        <li>Dans Excel, cliquez sur la cellule qui doit recevoir la quantité.</li>
+        <li>Choisissez ce que vous mesurez (éléments 3D, lignes ou hachures), puis la grandeur : <strong>Nb, ml, m² ou m³</strong>.</li>
+        <li>Cliquez sur la <strong>grosse flèche bleue</strong> : la quantité s'écrit dans la cellule. Si plusieurs mesures sont possibles (avec ou sans les ouvertures, par exemple), Estim Link vous demande laquelle prendre.</li>
+    </ol>
+    <a class="tuto-img" href="/assets/tuto/archicad-quantite.webp"><img src="/assets/tuto/archicad-quantite.webp" width="1600" height="900" loading="lazy" alt="Palette quantité : 1 type d’éléments, 2 grandeur, 3 importer, 4 ouvertures et équipements"></a>
+    <ul>
+        <li><strong>Cellule déjà remplie :</strong> avec <strong>=</strong>, la nouvelle mesure remplace l'ancienne. Avec <strong>+ − × ÷</strong>, elle s'ajoute au calcul.</li>
+        <li><strong>Portes, fenêtres et équipements :</strong> les deux boutons de droite préparent les postes de votre sélection. Vérifiez les désignations et les prix, puis insérez-les dans la feuille.</li>
+        <li><strong>ArchiCAD reste gris :</strong> vérifiez qu'Archicad est ouvert et que Tapir est chargé (étape 2), puis repassez la souris sur le panneau.</li>
+    </ul>
 
     <h2 id="aide">Besoin d'aide ?</h2>
     <p>Écrivez-nous : <a href="mailto:sanou.moham92@gmail.com" style="color:var(--accent);">sanou.moham92@gmail.com</a></p>
