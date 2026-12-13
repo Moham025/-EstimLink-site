@@ -1,8 +1,8 @@
 const views = {
-  dqe: ['product-dqe.png', 'Table DQE : lots de travaux, montants et génération du récapitulatif.'],
-  quantites: ['product-quantites.png', 'Feuilles de quantités : comptages, longueurs, surfaces et volumes.'],
-  accueil: ['product-accueil.png', 'Accueil : palettes de construction et recherche de prix Mercurial.'],
-  projets: ['product-projets.png', 'Profil : liste des projets enregistrés sur le poste.']
+  modele: ['volet-modele.png', 'Templates : un modèle de villa à étage, avec ses feuilles reliées.'],
+  lots: ['volet-lots.png', 'Accueil : choix du lot, titre, total et récapitulatif.'],
+  prix: ['volet-prix.png', 'Accueil : recherche dans Mercurial, puis la ligne écrite dans Excel.'],
+  bibliotheque: ['volet-bibliotheque.png', 'Profil : votre bibliothèque de prix.']
 };
 const tabs = [...document.querySelectorAll('[data-view]')];
 const panel = document.querySelector('#tour-panel');
