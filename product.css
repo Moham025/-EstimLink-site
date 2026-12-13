@@ -12,3 +12,10 @@
 .download-body{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 @media(max-width:900px){.download-card.with-box{grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:32px;padding:30px}}
 @media(max-width:639px){.download-card.with-box{grid-template-columns:minmax(0,1fr);gap:28px;padding:28px 25px}.download-box{max-width:230px;margin-inline:auto}}
+/* Deux boîtes pour un même installateur ; troisième boîte : manifeste pour Excel sur le web */
+.download-card.with-box{grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:48px}
+.download-boxes{display:grid;grid-template-columns:770fr 709fr;gap:20px;align-items:center}
+.download-body .download-note{font-size:13px;color:var(--muted);margin-top:12px}.web-card .button{margin-top:22px}
+.download-card.web-card{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:40px;align-items:center;padding:30px 52px;width:100%;max-width:980px;margin:22px auto 0}
+@media(max-width:959px){.download-card.with-box{grid-template-columns:minmax(0,1fr);gap:30px;padding:30px}.download-boxes{max-width:500px;width:100%;margin-inline:auto}.download-card.web-card{padding:30px}}
+@media(max-width:639px){.download-card.with-box{padding:28px 25px}.download-boxes{gap:12px}.download-boxes .download-box{max-width:none}.download-card.web-card{grid-template-columns:minmax(0,1fr);gap:24px;padding:28px 25px}.web-card .download-box{max-width:170px}}
