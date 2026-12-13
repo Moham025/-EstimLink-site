@@ -1,4 +1,5 @@
 const views = {
+  accueil: ['volet-accueil.png', 'Le volet Estim Link dans Excel : feuilles, quantités, lots et prix au même endroit.'],
   modele: ['volet-modele.png', 'Templates : un modèle de villa à étage, avec ses feuilles reliées.'],
   lots: ['volet-lots.png', 'Accueil : choix du lot, titre, total et récapitulatif.'],
   prix: ['volet-prix.png', 'Accueil : recherche dans Mercurial, puis la ligne écrite dans Excel.'],
