@@ -30,11 +30,11 @@
 
     <h2 id="excel">1. Installer EstimLink pour Windows</h2>
     <p>
-        Téléchargez et lancez <strong>EstimLink-Setup-2.0.17.exe</strong> (environ 80 Mo). Il installe le complément Excel
-        et l’agent local qui enregistre vos projets sur votre poste. Windows (UAC) vous demandera une confirmation.
+        Téléchargez et lancez <strong>EstimLink-Setup-2.0.19.exe</strong> (environ 80 Mo). Il installe le complément Excel
+        et l’agent local qui enregistre vos projets sur votre poste. Si Archicad est présent, Windows vous demandera <a href="#autorisation">une autorisation</a>.
     </p>
     <p style="margin-top:16px;">
-        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.17/EstimLink-Setup-2.0.17.exe">⬇ Télécharger EstimLink-Setup-2.0.17.exe</a>
+        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.19/EstimLink-Setup-2.0.19.exe">⬇ Télécharger EstimLink-Setup-2.0.19.exe</a>
     </p>
     <ol class="tuto">
         <li>Fermez Excel et Archicad, lancez l'installeur, puis cliquez sur <strong>Installer</strong>. Un écran bleu s’affiche avant ? <a href="#ecran-bleu">Voir comment continuer</a>.<a class="tuto-img" href="/assets/tuto/etape-1-installer.webp"><img src="/assets/tuto/etape-1-installer.webp" width="1600" height="900" loading="lazy" alt="Étape 1 : lancer l’installeur et cliquer sur Installer"></a></li>
@@ -53,6 +53,10 @@
     <div class="doc-callout">
         <p>Ne le faites que pour un fichier téléchargé depuis ce site. Sur un poste d’entreprise, ce bouton peut être bloqué : demandez à votre service informatique.</p>
     </div>
+    <h3 id="autorisation">Windows demande une autorisation ?</h3>
+    <p>Si Archicad est présent sur votre poste, l’installeur y ajoute l’add-on Tapir. Windows demande alors d’autoriser <strong>Windows PowerShell</strong> : cliquez sur <strong>Oui</strong>. Si la fenêtre ne s’affiche pas, cliquez sur l’icône qui clignote dans la barre des tâches.</p>
+    <a class="tuto-img" href="/assets/tuto/aide-autorisation.webp"><img src="/assets/tuto/aide-autorisation.webp" width="1600" height="900" loading="lazy" alt="Contrôle de compte d’utilisateur : cliquer sur Oui pour autoriser Windows PowerShell"></a>
+    <div class="doc-callout"><p>Vous avez cliqué sur Non ? Excel fonctionne quand même. Pour ajouter la liaison Archicad plus tard, relancez l’installeur.</p></div>
     <h3 id="bouton-absent">Le bouton n'apparaît pas ?</h3>
     <p>Le bouton reste jusqu'à la fermeture d'Excel. Si vous avez ouvert Excel autrement, lancez le raccourci : il ajoute le bouton sans modifier vos classeurs ouverts. Sinon, passez par <strong>Accueil → Compléments → Estim Link</strong>. Sur Excel 2021 : <strong>Insertion → petite flèche à droite de « Mes compléments » → Estim Link</strong>.</p>
     <a class="tuto-img" href="/assets/tuto/aide-bouton-absent.webp"><img src="/assets/tuto/aide-bouton-absent.webp" width="1600" height="900" loading="lazy" alt="Bouton absent : onglet Accueil, Compléments, puis Estim Link"></a>
