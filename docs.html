@@ -24,7 +24,7 @@
 </header>
 
 
-<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
+<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#agent-arrete">Agent arrêté (point rouge)</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
     <p class="kicker">Documentation</p>
     <h1>Démarrer avec EstimLink</h1>    <p>Un seul programme installe tout. Une solution NGNIOR CONCEPTION.</p>
 
@@ -120,6 +120,25 @@
         <li><strong>m³ :</strong> solides 3D.</li>
         <li><strong>Nb :</strong> blocs, comptés par nom.</li>
     </ul>
+
+    <h2 id="agent-arrete">L'agent EstimLink est arrêté (point rouge)</h2>
+    <p>L'agent est le petit programme installé avec EstimLink. Il lit Archicad, AutoCAD et Robot, et enregistre vos projets et vos prix sur votre PC. Le point à côté de <strong>Profil</strong>, en haut du volet, indique son état :</p>
+    <a class="tuto-img" href="/assets/tuto/aide-agent-point.webp"><img src="/assets/tuto/aide-agent-point.webp" width="637" height="106" loading="lazy" alt="Haut du volet EstimLink : point rouge à côté de Profil"></a>
+    <ul>
+        <li><strong>Vert :</strong> l'agent fonctionne.</li>
+        <li><strong>Orange :</strong> l'agent est trop ancien. Installez la <a href="/#telecharger" style="color:var(--accent);">dernière version</a>.</li>
+        <li><strong>Rouge :</strong> l'agent est arrêté. La lecture des logiciels et l'enregistrement sur le PC sont en pause.</li>
+    </ul>
+    <h3>Redémarrer l'agent</h3>
+    <ol>
+        <li>Cliquez sur le point rouge, puis sur <strong>Copier la commande</strong>. Vous pouvez aussi la copier ici : <code>%LOCALAPPDATA%\Programs\EstimLink-Agent\EstimLinkAgent.exe</code></li>
+        <li>Appuyez sur <strong>Windows + R</strong>, collez avec <strong>Ctrl + V</strong>, puis appuyez sur <strong>Entrée</strong>.</li>
+        <li>Le point repasse au vert en 10 secondes environ. Sinon, cliquez sur <strong>Revérifier</strong>.</li>
+    </ol>
+    <a class="tuto-img" href="/assets/tuto/aide-agent-arrete.webp"><img src="/assets/tuto/aide-agent-arrete.webp" width="648" height="391" loading="lazy" alt="Fenêtre Agent arrêté : Copier la commande, puis Windows + R"></a>
+    <div class="doc-callout">
+        <p>L'agent démarre tout seul à l'ouverture de Windows. Lancez-le normalement, pas « en tant qu'administrateur ». Toujours rouge ? Relancez l'installeur : il répare l'installation et conserve vos projets. Si le problème revient, contactez-nous.</p>
+    </div>
 
     <h2 id="aide">Besoin d'aide ?</h2>
     <p><a class="whatsapp-link" href="https://wa.me/22607330686?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20d%E2%80%99EstimLink." target="_blank" rel="noopener"><img src="/assets/whatsapp.webp" width="22" height="22" alt="">Nous contacter sur WhatsApp</a></p>
