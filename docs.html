@@ -30,11 +30,11 @@
 
     <h2 id="excel">1. Installer EstimLink pour Windows</h2>
     <p>
-        Téléchargez et lancez <strong>EstimLink-Setup-2.0.37.exe</strong> (environ 90 Mo). Il installe le complément Excel
+        Téléchargez et lancez <strong>EstimLink-Setup-2.0.39.exe</strong> (environ 90 Mo). Il installe le complément Excel
         et l’agent local qui enregistre vos projets sur votre poste. Si la liaison Archicad doit être ajoutée ou mise à jour, Windows vous demandera <a href="#autorisation">une autorisation</a>.
     </p>
     <p style="margin-top:16px;">
-        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.37/EstimLink-Setup-2.0.37.exe">⬇ Télécharger EstimLink-Setup-2.0.37.exe</a>
+        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.39/EstimLink-Setup-2.0.39.exe">⬇ Télécharger EstimLink-Setup-2.0.39.exe</a>
     </p>
     <ol class="tuto">
         <li>Fermez Excel et Archicad, lancez l'installeur, puis cliquez sur <strong>Installer</strong>. Un écran bleu s’affiche avant ? <a href="#ecran-bleu">Voir comment continuer</a>.<a class="tuto-img" href="/assets/tuto/etape-1-installer.webp"><img src="/assets/tuto/etape-1-installer.webp" width="1600" height="900" loading="lazy" alt="Étape 1 : lancer l’installeur et cliquer sur Installer"></a></li>
@@ -54,7 +54,7 @@
         <p>Ne le faites que pour un fichier téléchargé depuis ce site. Sur un poste d’entreprise, ce bouton peut être bloqué : demandez à votre service informatique.</p>
     </div>
     <h3 id="autorisation">Windows demande une autorisation ?</h3>
-    <p>Si Archicad est présent sur votre poste et que l’add-on Tapir y manque ou est trop ancien, l’installeur l’ajoute. Windows demande alors d’autoriser <strong>Windows PowerShell</strong> : cliquez sur <strong>Oui</strong>. Si la fenêtre ne s’affiche pas, cliquez sur l’icône qui clignote dans la barre des tâches. Si Tapir est déjà à jour, aucune autorisation n’est demandée.</p>
+    <p>Si Archicad est présent sur votre poste et que l’add-on Tapir ou la palette Estim Link y manque ou est trop ancien, l’installeur l’ajoute. Windows demande alors d’autoriser <strong>Windows PowerShell</strong> : cliquez sur <strong>Oui</strong>. Si la fenêtre ne s’affiche pas, cliquez sur l’icône qui clignote dans la barre des tâches. Si Tapir est déjà à jour, aucune autorisation n’est demandée.</p>
     <a class="tuto-img" href="/assets/tuto/aide-autorisation.webp"><img src="/assets/tuto/aide-autorisation.webp" width="1600" height="900" loading="lazy" alt="Contrôle de compte d’utilisateur : cliquer sur Oui pour autoriser Windows PowerShell"></a>
     <div class="doc-callout"><p>Vous avez cliqué sur Non ? Excel fonctionne quand même. Pour ajouter la liaison Archicad plus tard, relancez l’installeur et choisissez <strong>Réparer</strong>.</p></div>
     <h3 id="bouton-absent">Le bouton n'apparaît pas ?</h3>
@@ -105,6 +105,16 @@
         <li><strong>Portes, fenêtres et équipements :</strong> les deux boutons de droite préparent les postes de votre sélection. Vérifiez les désignations et les prix, puis insérez-les dans la feuille.</li>
         <li><strong>ArchiCAD reste gris :</strong> vérifiez qu'Archicad est ouvert et que Tapir est chargé (étape 2), puis repassez la souris sur le panneau.</li>
     </ul>
+
+    <h3 id="palette-archicad">Travailler sans quitter Archicad</h3>
+    <p>Depuis la version 2.0.39, une palette Estim Link s'installe aussi dans Archicad 25 à 30. Elle affiche votre feuille Excel et importe les quantités de votre sélection.</p>
+    <ol>
+        <li>Après l'installation, redémarrez Archicad et ouvrez votre projet.</li>
+        <li>Ouvrez la palette par le menu <strong>Estim Link</strong>, puis accrochez-la à un bord de la fenêtre.</li>
+        <li>Ouvrez votre classeur dans Excel avec le volet Estim Link, ou directement dans la palette en cliquant sur son nom, en haut à gauche.</li>
+        <li>Sélectionnez vos éléments dans Archicad, cliquez sur la cellule dans la palette, puis sur la <strong>grosse flèche bleue</strong>.</li>
+    </ol>
+    <p>Le menu Estim Link n'apparaît pas ? Fermez Archicad et ouvrez <strong>Verifier EstimLink</strong> dans le menu Démarrer.</p>
 
     <h2 id="autocad">7. Importer une quantité d'AutoCAD</h2>
     <p>Il n'y a rien à installer dans AutoCAD. Il faut la version 2.0.17 d'EstimLink ou plus récente. AutoCAD LT n'est pas pris en charge.</p>
