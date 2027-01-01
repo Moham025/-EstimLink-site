@@ -24,7 +24,7 @@
 </header>
 
 
-<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#agent-arrete">Agent arrêté (point rouge)</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
+<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#robot">08 · Liaison Robot</a><a href="#agent-arrete">Agent arrêté (point rouge)</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
     <p class="kicker">Documentation</p>
     <h1>Démarrer avec EstimLink</h1>    <p>Un seul programme installe tout. Une solution NGNIOR CONCEPTION.</p>
 
@@ -145,6 +145,23 @@
     </ul>
     <p>L'onglet Estim Link n'apparaît pas ? Fermez AutoCAD, relancez l'installeur EstimLink et choisissez <strong>Réparer</strong>.</p>
 
+    <h2 id="robot">8. Importer une quantité de Robot</h2>
+    <p>Il n'y a aucune palette à installer dans Robot : la liaison est déjà dans le volet Excel. Estim Link lit votre projet et n'y modifie rien. La liaison a été essayée avec Robot Structural Analysis Professional 2024.</p>
+    <ol>
+        <li>Dans Robot, ouvrez votre projet. Les poutres, poteaux et semelles doivent déjà être <strong>calculés dans le module béton armé</strong>.</li>
+        <li>Dans la <strong>Palette quantité</strong>, cliquez sur le nom du logiciel ou sur la flèche en haut à droite, puis choisissez <strong>Robot</strong>.</li>
+        <li>Choisissez le type d'élément : <strong>poteau, poutre, semelle ou dalle</strong>.</li>
+        <li>Dans Robot, sélectionnez la <strong>barre</strong> d'un poteau ou d'une poutre, le <strong>nœud au pied du poteau</strong> pour une semelle, ou le <strong>panneau</strong> d'une dalle.</li>
+        <li>Dans Excel, cliquez sur la cellule, choisissez l'unité, puis cliquez sur la <strong>grosse flèche bleue</strong>.</li>
+    </ol>
+    <ul>
+        <li><strong>kg, t ou barre :</strong> l'acier, au total ou par diamètre. Les barres font 12 m, sans compter les chutes.</li>
+        <li><strong>m³ :</strong> le béton.</li>
+        <li><strong>m² :</strong> le coffrage.</li>
+        <li><strong>Dalles :</strong> béton et sous-face seulement, sans l'acier. Les poutres ne sont pas déduites.</li>
+    </ul>
+    <p>Un élément n'est pas encore calculé ? Estim Link vous le signale et ne le compte pas.</p>
+
     <h2 id="agent-arrete">L'agent EstimLink est arrêté (point rouge)</h2>
     <p>L'agent est le petit programme installé avec EstimLink. Il lit Archicad, AutoCAD et Robot, et enregistre vos projets et vos prix sur votre PC. Le point à côté de <strong>Profil</strong>, en haut du volet, indique son état :</p>
     <a class="tuto-img" href="/assets/tuto/aide-agent-point.webp"><img src="/assets/tuto/aide-agent-point.webp" width="637" height="106" loading="lazy" alt="Haut du volet EstimLink : point rouge à côté de Profil"></a>
@@ -169,7 +186,7 @@
     <p>Ou par e-mail : <a href="mailto:estimlink.app@gmail.com" style="color:var(--accent);">estimlink.app@gmail.com</a></p>
 </main></div>
 
-<footer class="site-footer"><div class="container"><div class="footer-main"><div><a class="brand" href="/#top"><img src="/assets/brand-mark.svg" width="83" height="36" alt=""><span>Estim<span class="brand-link">Link</span></span></a><p>Du métré au devis, dans Excel.</p><span class="company-signature">UNE SOLUTION NGNIOR CONCEPTION</span></div><nav aria-label="Liens de pied de page"><a href="/#produit">Le complément</a><a href="/#ecosysteme">La version 2</a><a href="/docs.html">Documentation</a><a href="mailto:estimlink.app@gmail.com">E-mail</a><a class="whatsapp-link" href="https://wa.me/22654186091?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20d%E2%80%99EstimLink." target="_blank" rel="noopener"><img src="/assets/whatsapp.webp" width="22" height="22" alt="">Nous contacter sur WhatsApp</a></nav></div><div class="footer-bottom"><span>© 2026 NGNIOR CONCEPTION · EstimLink</span><span>Excel, Edge, AutoCAD et Archicad sont des marques de leurs propriétaires respectifs.</span></div></div></footer>
+<footer class="site-footer"><div class="container"><div class="footer-main"><div><a class="brand" href="/#top"><img src="/assets/brand-mark.svg" width="83" height="36" alt=""><span>Estim<span class="brand-link">Link</span></span></a><p>Du métré au devis, dans Excel.</p><span class="company-signature">UNE SOLUTION NGNIOR CONCEPTION</span></div><nav aria-label="Liens de pied de page"><a href="/#produit">Le complément</a><a href="/#ecosysteme">La version 2</a><a href="/docs.html">Documentation</a><a href="mailto:estimlink.app@gmail.com">E-mail</a><a class="whatsapp-link" href="https://wa.me/22654186091?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20d%E2%80%99EstimLink." target="_blank" rel="noopener"><img src="/assets/whatsapp.webp" width="22" height="22" alt="">Nous contacter sur WhatsApp</a></nav></div><div class="footer-bottom"><span>© 2026 NGNIOR CONCEPTION · EstimLink</span><span>Excel, Edge, AutoCAD, Robot Structural Analysis et Archicad sont des marques de leurs propriétaires respectifs.</span></div></div></footer>
 
 
 </body>
