@@ -30,14 +30,14 @@
 
     <h2 id="excel">1. Installer EstimLink pour Windows</h2>
     <p>
-        Téléchargez et lancez <strong>EstimLink-Setup-2.0.43.exe</strong> (environ 90 Mo). Il installe le complément Excel
+        Téléchargez et lancez <strong>EstimLink-Setup-2.0.44.exe</strong> (environ 90 Mo). Il installe le complément Excel
         et l’agent local qui enregistre vos projets sur votre poste. Si la liaison Archicad doit être ajoutée ou mise à jour, Windows vous demandera <a href="#autorisation">une autorisation</a>.
     </p>
     <p style="margin-top:16px;">
-        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.43/EstimLink-Setup-2.0.43.exe">⬇ Télécharger EstimLink-Setup-2.0.43.exe</a>
+        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.44/EstimLink-Setup-2.0.44.exe">⬇ Télécharger EstimLink-Setup-2.0.44.exe</a>
     </p>
     <ol class="tuto">
-        <li>Fermez Excel et Archicad, lancez l'installeur, puis cliquez sur <strong>Installer</strong>. Un écran bleu s’affiche avant ? <a href="#ecran-bleu">Voir comment continuer</a>.<a class="tuto-img" href="/assets/tuto/etape-1-installer.webp"><img src="/assets/tuto/etape-1-installer.webp" width="1600" height="900" loading="lazy" alt="Étape 1 : lancer l’installeur et cliquer sur Installer"></a></li>
+        <li>Fermez Excel, Archicad et AutoCAD, lancez l'installeur, puis cliquez sur <strong>Installer</strong>. Un écran bleu s’affiche avant ? <a href="#ecran-bleu">Voir comment continuer</a>.<a class="tuto-img" href="/assets/tuto/etape-1-installer.webp"><img src="/assets/tuto/etape-1-installer.webp" width="1600" height="900" loading="lazy" alt="Étape 1 : lancer l’installeur et cliquer sur Installer"></a></li>
         <li>À la fin, cliquez sur <strong>Terminer</strong>. L'agent démarre automatiquement et se relancera à chaque ouverture de session Windows.<a class="tuto-img" href="/assets/tuto/etape-2-terminer.webp"><img src="/assets/tuto/etape-2-terminer.webp" width="1600" height="900" loading="lazy" alt="Étape 2 : cliquer sur Terminer"></a></li>
         <li>Double-cliquez sur le raccourci <strong>Estim Link</strong> du Bureau : Excel s'ouvre.<a class="tuto-img" href="/assets/tuto/etape-3-raccourci.webp"><img src="/assets/tuto/etape-3-raccourci.webp" width="1600" height="900" loading="lazy" alt="Étape 3 : double-cliquer sur le raccourci Estim Link du Bureau"></a></li>
         <li>Dans l'onglet <strong>Accueil</strong>, cliquez sur le bouton <strong>Estim Link</strong>.<a class="tuto-img" href="/assets/tuto/etape-4-bouton.webp"><img src="/assets/tuto/etape-4-bouton.webp" width="1600" height="900" loading="lazy" alt="Étape 4 : cliquer sur le bouton Estim Link, à droite de l’onglet Accueil d’Excel"></a></li>
@@ -117,7 +117,7 @@
     <p>Le menu Estim Link n'apparaît pas ? Fermez Archicad et ouvrez <strong>Verifier EstimLink</strong> dans le menu Démarrer.</p>
 
     <h2 id="autocad">7. Importer une quantité d'AutoCAD</h2>
-    <p>Il n'y a rien à installer dans AutoCAD. Il faut la version 2.0.17 d'EstimLink ou plus récente. AutoCAD LT n'est pas pris en charge.</p>
+    <p>Depuis le volet Excel, il n'y a rien à régler dans AutoCAD. AutoCAD LT n'est pas pris en charge.</p>
     <ol>
         <li>Dans la <strong>Palette quantité</strong>, cliquez sur le nom du logiciel ou sur la flèche en haut à droite, puis choisissez <strong>AutoCAD</strong>.</li>
         <li>Choisissez l'unité de votre dessin : <strong>mm, cm ou m</strong>.</li>
@@ -128,8 +128,22 @@
         <li><strong>ml :</strong> lignes, polylignes, arcs et cercles.</li>
         <li><strong>m² :</strong> contours fermés et hachures. Une polyligne ouverte n'a pas de surface.</li>
         <li><strong>m³ :</strong> solides 3D.</li>
-        <li><strong>Nb :</strong> blocs, comptés par nom.</li>
+        <li><strong>Nb :</strong> tous les objets sélectionnés, et les blocs comptés par nom.</li>
     </ul>
+
+    <h3 id="palette-autocad">Travailler sans quitter AutoCAD</h3>
+    <p>Depuis la version 2.0.44, une palette Estim Link s'installe aussi dans AutoCAD 2021 à 2026. Elle affiche votre feuille Excel et importe les mesures de votre sélection. Rien n'est écrit dans votre dessin.</p>
+    <ol>
+        <li>Après l'installation, redémarrez AutoCAD et ouvrez votre dessin.</li>
+        <li>Ouvrez la palette par l'onglet <strong>Estim Link</strong> du ruban, ou tapez <strong>ESTIMLINK</strong> dans la ligne de commande.</li>
+        <li>Choisissez l'unité du dessin, sélectionnez vos objets, cliquez sur la cellule dans la palette, puis sur la <strong>grosse flèche bleue</strong>.</li>
+    </ol>
+    <ul>
+        <li><strong>Calques :</strong> cliquez sur un calque, tous ses objets sont sélectionnés.</li>
+        <li><strong>Petite flèche ↗ dans une cellule :</strong> elle retrouve dans le dessin les objets qui ont donné la quantité.</li>
+        <li><strong>Portes, fenêtres et équipements :</strong> ils doivent être des blocs. Les dimensions sont lues dans les attributs LARGEUR et HAUTEUR, ou dans un nom comme « porte 80x220 ».</li>
+    </ul>
+    <p>L'onglet Estim Link n'apparaît pas ? Fermez AutoCAD, relancez l'installeur EstimLink et choisissez <strong>Réparer</strong>.</p>
 
     <h2 id="agent-arrete">L'agent EstimLink est arrêté (point rouge)</h2>
     <p>L'agent est le petit programme installé avec EstimLink. Il lit Archicad, AutoCAD et Robot, et enregistre vos projets et vos prix sur votre PC. Le point à côté de <strong>Profil</strong>, en haut du volet, indique son état :</p>
