@@ -24,17 +24,17 @@
 </header>
 
 
-<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#robot">08 · Liaison Robot</a><a href="#agent-arrete">Agent arrêté (point rouge)</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
+<div class="container doc-layout"><aside class="doc-sidebar" aria-label="Sommaire du guide"><p>GUIDE D’INSTALLATION</p><a href="#excel">01 · Excel Windows</a><a href="#archicad">02 · Connecteur Archicad</a><a href="#web">03 · Excel sur le web</a><a href="#connexion">04 · Connexion</a><a href="#premier-devis">05 · Premier devis</a><a href="#liaison">06 · Liaison Archicad</a><a href="#autocad">07 · Liaison AutoCAD</a><a href="#robot">08 · Liaison Robot</a><a href="#ia">09 · Connecter votre IA</a><a href="#agent-arrete">Agent arrêté (point rouge)</a><a href="#aide">Besoin d’aide ?</a></aside><main class="doc-wrap" id="contenu">
     <p class="kicker">Documentation</p>
     <h1>Démarrer avec EstimLink</h1>    <p>Un seul programme installe tout. Une solution NGNIOR CONCEPTION.</p>
 
     <h2 id="excel">1. Installer EstimLink pour Windows</h2>
     <p>
-        Téléchargez et lancez <strong>EstimLink-Setup-2.0.45.exe</strong> (environ 90 Mo). Il installe le complément Excel
+        Téléchargez et lancez <strong>EstimLink-Setup-2.0.46.exe</strong> (environ 90 Mo). Il installe le complément Excel
         et l’agent local qui enregistre vos projets sur votre poste. Si la liaison Archicad doit être ajoutée ou mise à jour, Windows vous demandera <a href="#autorisation">une autorisation</a>.
     </p>
     <p style="margin-top:16px;">
-        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.45/EstimLink-Setup-2.0.45.exe">⬇ Télécharger EstimLink-Setup-2.0.45.exe</a>
+        <a class="button" href="https://github.com/Moham025/-EstimLink-site/releases/download/v2.0.46/EstimLink-Setup-2.0.46.exe">⬇ Télécharger EstimLink-Setup-2.0.46.exe</a>
     </p>
     <ol class="tuto">
         <li>Fermez Excel, Archicad et AutoCAD, lancez l'installeur, puis cliquez sur <strong>Installer</strong>. Un écran bleu s’affiche avant ? <a href="#ecran-bleu">Voir comment continuer</a>.<a class="tuto-img" href="/assets/tuto/etape-1-installer.webp"><img src="/assets/tuto/etape-1-installer.webp" width="1600" height="900" loading="lazy" alt="Étape 1 : lancer l’installeur et cliquer sur Installer"></a></li>
@@ -161,6 +161,15 @@
         <li><strong>Dalles :</strong> béton et sous-face seulement, sans l'acier. Les poutres ne sont pas déduites.</li>
     </ul>
     <p>Un élément n'est pas encore calculé ? Estim Link vous le signale et ne le compte pas.</p>
+
+    <h2 id="ia">9. Connecter votre IA</h2>
+    <p>Depuis la version 2.0.46, une IA installée sur votre PC (Claude Code, Codex, Cursor…) peut lire vos prix unitaires et vos types d'ouverture. Elle ne peut les modifier que si vous l'autorisez.</p>
+    <ol>
+        <li>Dans Excel, ouvrez le volet Estim Link, puis les <strong>Paramètres</strong> (l'écrou en haut à droite).</li>
+        <li>Dans <strong>Connecter mon IA</strong>, cliquez sur <strong>Copier</strong> à côté du nom de votre IA, puis collez le texte à l'endroit indiqué.</li>
+        <li>Pour qu'elle puisse ajouter, modifier ou supprimer, mettez <strong>Autoriser l'IA à modifier</strong> sur <strong>Oui</strong>. Une suppression est définitive : demandez d'abord un aperçu.</li>
+    </ol>
+    <p>Le lien ne fonctionne que sur ce PC, quand l'agent EstimLink est lancé. Un site comme ChatGPT, ouvert dans le navigateur, ne peut pas l'utiliser.</p>
 
     <h2 id="agent-arrete">L'agent EstimLink est arrêté (point rouge)</h2>
     <p>L'agent est le petit programme installé avec EstimLink. Il lit Archicad, AutoCAD et Robot, et enregistre vos projets et vos prix sur votre PC. Le point à côté de <strong>Profil</strong>, en haut du volet, indique son état :</p>
